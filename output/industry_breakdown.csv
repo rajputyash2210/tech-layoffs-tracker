@@ -1,0 +1,16 @@
+Industry,layoff_events,total_laid_off,avg_per_event
+Retail,199,69353.0,349.0
+Consumer,129,66312.0,514.0
+Other,129,57936.0,449.0
+Transportation,142,42358.0,298.0
+Finance,289,42299.0,146.0
+Food,129,41430.0,321.0
+Healthcare,179,35707.0,199.0
+Hardware,32,31074.0,971.0
+Travel,67,22259.0,332.0
+Real Estate,90,19108.0,212.0
+Education,92,17376.0,189.0
+Sales,43,14933.0,347.0
+Infrastructure,35,14861.0,425.0
+Crypto,80,13538.0,169.0
+Marketing,119,12118.0,102.0

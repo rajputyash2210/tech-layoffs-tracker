@@ -1,0 +1,16 @@
+Company,Industry,Country,Laid_Off_Count,Date
+Google,Consumer,United States,12000.0,2023-01-20 00:00:00
+Meta,Consumer,United States,11000.0,2022-11-09 00:00:00
+Meta,Consumer,United States,10000.0,2023-03-14 00:00:00
+Microsoft,Other,United States,10000.0,2023-01-18 00:00:00
+Amazon,Retail,United States,10000.0,2022-11-16 00:00:00
+Amazon,Retail,United States,9000.0,2023-03-20 00:00:00
+Ericsson,Other,Sweden,8500.0,2023-02-24 00:00:00
+SAP,Other,Germany,8000.0,2024-01-23 00:00:00
+Flink,Food,Germany,8000.0,2023-04-24 00:00:00
+Amazon,Retail,United States,8000.0,2023-01-04 00:00:00
+Salesforce,Sales,United States,8000.0,2023-01-04 00:00:00
+Dell,Hardware,United States,6650.0,2023-02-06 00:00:00
+Philips,Healthcare,Netherlands,6000.0,2023-01-30 00:00:00
+Micron,Hardware,United States,4800.0,2023-01-01 00:00:00
+Booking.com,Travel,Netherlands,4375.0,2020-07-30 00:00:00
